@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Vehicles</title>
+      <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <h2>Vehicle List</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Owner</th>
+            <th>Vehicle Number</th>
+            <th>Model</th>
+        </tr>
+
+        {% for row in data %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+
+    <br><a href="/" class="back">Back to Home</a>
+</body>
+</html>
+<!--<!DOCTYPE html>
+<html>
+<head>
+  <title>View Vehicles</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- Sidebar 
+    <div class="sidebar">
+      <h2>⚙ Vehicle Service</h2>
+      <a href="/">Dashboard</a>
+      <a href="/add_vehicle">Add Vehicle</a>
+      <a href="/view_vehicles">View Vehicles</a>
+      <a href="/add_service">Add Service</a>
+      <a href="/view_services">View Services</a>
+    </div>
+
+    <!-- Main content 
+    <div class="main-content">
+      <h2>Vehicle List</h2>
+
+      <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <tr>
+          <th>ID</th>
+          <th>Owner</th>
+          <th>Vehicle Number</th>
+          <th>Model</th>
+        </tr>
+
+        {% for v in vehicles %}
+        <tr>
+          <td>{{ v[0] }}</td>
+          <td>{{ v[1] }}</td>
+          <td>{{ v[2] }}</td>
+          <td>{{ v[3] }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+
+      <br>
+      <a href="/" class="back">Back to Home</a>
+    </div>
+
+  </div>
+</body>
+</html>
+<!--<body>
+    <h2>Vehicle List</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Owner</th>
+            <th>Vehicle Number</th>
+            <th>Model</th>
+        </tr>
+
+        {% for row in data %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+
+    <br><a href="/" class="back">Back to Home</a>
+</body>
+</html>

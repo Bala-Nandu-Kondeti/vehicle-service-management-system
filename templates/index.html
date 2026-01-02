@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle Service Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<div class="sidebar">
+  <h2>⚙ Vehicle Service</h2>
+  <a href="/">🏠 Dashboard</a>
+  <a href="/add_vehicle">➕ Add Vehicle</a>
+  <a href="/view_vehicles">🚗 View Vehicles</a>
+  <a href="/add_service">🛠 Add Service</a>
+  <a href="/view_services">📋 View Services</a>
+</div>
+
+<div class="header">
+  <h3>Dashboard</h3>
+  <span>Welcome, Admin</span>
+</div>
+<div class="main">
+
+  <div class="cards">
+    <div class="card blue">
+      <h3>🛠Total Vehicles</h3>
+      <h1>{{ total_vehicles }}</h1>
+    </div>
+
+    <div class="card green">
+      <h3>Total Services</h3>
+      <h1>{{ total_services }}</h1>
+    </div>
+
+    <div class="card sky">
+      <h3>🚗     Upcoming <br>Services</h3>
+      <h1>{{ upcoming }}</h1>
+    </div>
+
+    <div class="card orange">
+      <h3>➕Overdue Services</h3>
+      <h1>{{ overdue }}</h1>
+    </div>
+  </div>
+
+</div>
+<!--<header>
+    <h1>Vehicle Service Management System</h1>
+</header>
+
+<nav>
+    <a href="/add_vehicle">Add Vehicle</a>
+    <a href="/view_vehicles">View Vehicles</a>
+    <a href="/add_service">Add Service</a>
+    <a href="/view_services">View Services</a>
+</nav>-->
+
+</body>
+</html>

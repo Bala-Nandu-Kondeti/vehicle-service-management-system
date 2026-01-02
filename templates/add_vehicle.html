@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Vehicle</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <h2>Add Vehicle Details</h2>
+    <form method="POST">
+        Owner Name: <input type="text" name="owner" required><br><br>
+        Vehicle No: <input type="text" name="vehicle_no" required><br><br>
+        Model: <input type="text" name="model" required><br><br>
+        Issue: <textarea name="issue" required></textarea><br><br>
+        <button type="submit">Save</button>
+    </form>
+    <br>"
+    <a href="/" class="back">Back to Home</a>
+</body>
+</html>

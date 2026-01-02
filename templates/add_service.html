@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Service</title>
+</head>
+<body>
+    <h2>Add Service Details</h2>
+     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    <form method="POST">
+        Select Vehicle:
+        <select name="vehicle_id">
+            {% for v in vehicles %}
+            <option value="{{ v[0] }}">{{ v[1] }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        Service Issue:
+        <textarea name="issue"></textarea><br><br>
+
+        Service Date:
+        <input type="date" name="service_date"><br><br>
+
+        <button type="submit">Save</button>
+    </form>
+    <!--<div class="main">
+
+  <div class="cards">
+    <div class="card blue">
+      <h3>Total Vehicles</h3>
+      <h1>{{ total_vehicles }}</h1>
+    </div>
+
+    <div class="card green">
+      <h3>Total Services</h3>
+      <h1>{{ total_services }}</h1>
+    </div>
+
+    <div class="card sky">
+      <h3>Upcoming Services</h3>
+      <h1>{{ upcoming }}</h1>
+    </div>
+
+    <div class="card orange">
+      <h3>Overdue Services</h3>
+      <h1>{{ overdue }}</h1>
+    </div>
+  </div>-->
+
+</div>
+        <br><a href="/" class="back">Back to Home</a>
+</body>
+</html>
